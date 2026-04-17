@@ -1,0 +1,23 @@
+name: ml_practice
+channels:
+  - conda-forge
+channel_priority: strict
+
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - jupyterlab
+  - ipykernel
+  - datasets == 3.6.0
+  - pyarrow
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - optuna
+  - kagglehub
+  - pip:
+      - pytorch-crf

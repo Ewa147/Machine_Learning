@@ -1,0 +1,3 @@
+Creating virtual envrionment in Anaconda prompt:
+run command: conda env create -f (path to enviornment.yaml file)
+In the Jupyter notebook pick the created envrionment
